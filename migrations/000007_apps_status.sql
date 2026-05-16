@@ -1,0 +1,3 @@
+ALTER TABLE apps
+  ADD COLUMN status VARCHAR(32) NOT NULL DEFAULT 'active' AFTER name,
+  ADD COLUMN disabled_at DATETIME(6) NULL AFTER status;

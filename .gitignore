@@ -1,0 +1,22 @@
+# Tool/runtime state
+.omx/
+.omc/
+.agents/
+.codex/
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+# Go
+bin/
+dist/
+coverage.out
+*.test
+
+# Env
+.env
+.env.*
+
+!.env.example

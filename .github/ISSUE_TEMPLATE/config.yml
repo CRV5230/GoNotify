@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 阅读仓库说明与贡献指南
+    url: ../README.md
+    about: 提交前请先阅读 README 与 CONTRIBUTING，确认问题边界与验证方式。

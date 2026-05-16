@@ -1,0 +1,18 @@
+# 默认代码所有者
+# 如果实际 GitHub 用户名不是 @crv，请在公开协作前替换为正确账号。
+
+* @crv
+
+# 仓库入口与治理
+/.github/ @crv
+/README.md @crv
+/CONTRIBUTING.md @crv
+/SECURITY.md @crv
+/SUPPORT.md @crv
+/docs/release/ @crv
+/docs/public/ @crv
+
+# 运行时与核心实现
+/cmd/ @crv
+/internal/ @crv
+/migrations/ @crv
